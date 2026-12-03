@@ -1,0 +1,99 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "학교 상징이 공룡이에요. 경남에서 공룡 발자국이 많이 나와서래요.",
+   "en": "The school symbol is a dinosaur, because lots of dino footprints are found in the region."
+  },
+  {
+   "t": "건물 이름이 401호관 같은 숫자라서 처음엔 암호 같았어요.",
+   "en": "Buildings have numbers like Bldg 401. At first it felt like a code."
+  },
+  {
+   "t": "개척탑 앞에서 만나자고 하면 아무도 안 헤매요.",
+   "en": "Say 'meet at the Gaecheok Tower' and nobody gets lost."
+  },
+  {
+   "t": "교훈이 개척이래요. 저는 오늘 새 학식 메뉴를 개척해 볼게요.",
+   "en": "The motto is 'pioneer'. Today I'm pioneering a new cafeteria menu."
+  },
+  {
+   "t": "가을 개척대동제는 사흘 동안 하는데 하루도 빼먹기 싫어요.",
+   "en": "The autumn Gaecheok Daedongje runs three days, and I don't want to miss any."
+  },
+  {
+   "t": "시월엔 남강 유등 보러 시내로 나가요. 강 위에 등이 가득해요.",
+   "en": "In October I head downtown to see the lanterns on the Namgang River."
+  },
+  {
+   "t": "생일이 둘인 학교예요. 4월이랑 10월이요. 케이크도 두 번이면 좋겠어요.",
+   "en": "This school has two birthdays, April and October. Two cakes would be nice."
+  },
+  {
+   "t": "2021년에 두 학교가 합쳐졌대요. 선배들 학생증 이름이 달라요.",
+   "en": "Two schools merged in 2021. Older students' ID cards have a different name."
+  },
+  {
+   "t": "통영캠퍼스엔 실습선 새바다호가 있대요. 한 번 타 보고 싶어요.",
+   "en": "The Tongyeong campus has a training ship, Saebada. I'd love to ride it."
+  },
+  {
+   "t": "민주광장은 낮엔 쉬는 곳이고 축제 땐 제일 시끄러운 곳이에요.",
+   "en": "Democracy Square is for resting by day and the loudest spot at festivals."
+  },
+  {
+   "t": "캠퍼스 안에 중고등학교도 있어서 등굣길에 교복 입은 학생들을 봐요.",
+   "en": "There's a middle and high school on campus, so I see kids in uniforms on the way in."
+  },
+  {
+   "t": "가좌동에 가야 무덤이 있었대요. 학교 땅에 천오백 년 이야기가 있어요.",
+   "en": "There were Gaya tombs in Gajwa-dong. This ground holds fifteen centuries of stories."
+  },
+  {
+   "t": "느티나무 그늘이 많아서 여름 공강엔 벤치 자리 경쟁이 있어요.",
+   "en": "With all the zelkova shade, there's competition for benches in summer."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관|학술정보관",
+   "t": "도서관 시험 기간 자리 예약은 알람 맞춰 놓고 해요.",
+   "en": "I set an alarm to reserve a library seat during exams."
+  },
+  {
+   "rx": "남명학관",
+   "t": "남명학관은 31동이에요. 번호로 부르는 게 더 빨라요.",
+   "en": "Nammyeong Hall is Bldg 31. Saying the number is faster."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞 잔디는 졸업 사진 단골 배경이에요.",
+   "en": "The lawn in front of the University Headquarters is a classic graduation photo spot."
+  },
+  {
+   "rx": "박물관",
+   "t": "박물관에서 학교가 발굴한 가야 유물을 볼 수 있대요.",
+   "en": "The museum shows Gaya relics the school helped excavate."
+  },
+  {
+   "rx": "야외공연장",
+   "t": "야외공연장은 축제 때 앞자리 맡으려고 일찍 와야 해요.",
+   "en": "Come early to the outdoor stage at festival time if you want a front spot."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관 식당은 점심이면 줄이 계단까지 이어져요.",
+   "en": "At lunch, the student center cafeteria line reaches the stairs."
+  },
+  {
+   "rx": "기숙사|생활관",
+   "t": "생활관에서 강의동까지 걸으면 딱 잠이 깨는 거리예요.",
+   "en": "The walk from the dorm to class is just long enough to wake up."
+  },
+  {
+   "rx": "스포츠 콤플렉스|체육관",
+   "t": "체육관에 오면 공룡처럼 튼튼해질 것 같은 기분이에요.",
+   "en": "Coming to the gym makes me feel I'll grow strong as a dinosaur."
+  }
+ ]
+}
