@@ -10,5 +10,9 @@
 | 1995 통영수산대학 통합, 1984 사범대학 부설 중고등학교 개교 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 |
 | 1988 박물관의 가좌동 고분군 4기 발굴, 6세기 가야 | 한국민족문화대백과 「진주 가좌동 고분군」 https://encykorea.aks.ac.kr/Article/E0054880 |
 | 남명학관 31동, 개척탑, 민주광장, 부설 중고등학교 위치 | 경상국립대 가좌캠퍼스 지도 https://www.gnu.ac.kr/main/cm/campusmap/selectCampusmap.do?campusId=gajwa |
+| 진주농과대학 첫 입학 정원 80명 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 (2026-12-03 확인) |
+| 건학기념일 4월 30일(1910년 공립진주실업학교), 개교기념일 10월 20일 | 대학저널 https://www.dhnews.co.kr/news/view/1065575951414236 (2026-12-03 확인) |
+| 2007년 자외선에 붉게 빛나는 복제 고양이 | 영문 위키백과 https://en.wikipedia.org/wiki/Gyeongsang_National_University (2026-12-03 확인) |
+| 개척대동제 장소와 사흘 일정 | 메트로신문 https://www.metroseoul.co.kr/article/20231010500397 (2026-12-03 확인) |
 
 학교 공식 연혁 페이지로 한 번 더 대조하면 좋다. 틀린 것을 찾으면 facts.json과 이 표를 같이 고친다.
