@@ -95,5 +95,148 @@
    "t": "체육관에 오면 공룡처럼 튼튼해질 것 같은 기분이에요.",
    "en": "Coming to the gym makes me feel I'll grow strong as a dinosaur."
   }
+ ],
+ "seasons": [
+  {
+   "id": "term",
+   "months": [
+    3,
+    9
+   ],
+   "icon": "🎒",
+   "t": "개강 주간",
+   "en": "First week of term",
+   "hint": "교양학관에서 첫 수업 강의실 찾기",
+   "hintEn": "Find your first classroom in the Liberal Arts Hall",
+   "rx": "교양학관",
+   "xp": 40,
+   "say": "개강 첫날엔 401호관이 어느 쪽인지 묻는 사람이 꼭 있어요.",
+   "sayEn": "On the first day someone always asks which way Building 401 is."
+  },
+  {
+   "id": "founders",
+   "months": [
+    4
+   ],
+   "icon": "🎂",
+   "t": "건학기념일",
+   "en": "Foundation Day",
+   "hint": "박물관에서 1910년 실업학교 이야기 찾아보기",
+   "hintEn": "Look up the 1910 vocational school story at the museum",
+   "rx": "경상국립대학교박물관",
+   "xp": 60,
+   "say": "4월 30일은 첫 번째 생일이에요. 두 번째 생일은 10월에 와요.",
+   "sayEn": "April 30 is the first birthday. The second one comes in October."
+  },
+  {
+   "id": "zelkova",
+   "months": [
+    5,
+    11
+   ],
+   "icon": "🌿",
+   "t": "느티나무 길",
+   "en": "Zelkova walk",
+   "hint": "개척탑 앞 민주광장 지나 대학본부까지 걷기",
+   "hintEn": "Walk past the Pioneer Tower and Democracy Plaza to the headquarters",
+   "rx": "^대학본부$",
+   "xp": 50,
+   "say": "느티나무는 5월엔 연두색, 11월엔 갈색이라 같은 길이 두 번 새로워요.",
+   "sayEn": "The zelkovas are bright green in May and brown in November, so the same path feels new twice."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "학술정보관에서 오늘 할 분량 끝내기",
+   "hintEn": "Finish today's study plan at the Academic Information Center",
+   "rx": "학술정보관|중앙도서관",
+   "xp": 60,
+   "say": "시험 기간엔 공룡도 도서관에 올 것 같은 분위기예요.",
+   "sayEn": "During exams it feels like even the dinosaur mascot would come study."
+  },
+  {
+   "id": "fest",
+   "months": [
+    10
+   ],
+   "icon": "🎉",
+   "t": "개척대동제",
+   "en": "Gaecheok Daedongje",
+   "hint": "야외공연장 앞자리 일찍 맡아 두기",
+   "hintEn": "Save a front spot at the outdoor stage early",
+   "rx": "야외공연장",
+   "xp": 70,
+   "say": "10월 20일 개교기념일이랑 축제가 같은 달이라 시월은 생일 주간 같아요.",
+   "sayEn": "Founding Day on October 20 and the festival share a month, so October feels like one long birthday."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "도서관 열람실에서 마지막 문제 풀기",
+   "hintEn": "Solve the last practice problem in the library reading room",
+   "kind": "library",
+   "xp": 70,
+   "say": "기말 마지막 날엔 남강 바람 쐬러 시내로 나가요.",
+   "sayEn": "On the last day of finals I head downtown for some Namgang river air."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "생활관 들러 계절학기 듣는 친구 응원하기",
+   "hintEn": "Visit the dorms to cheer on a friend taking summer classes",
+   "kind": "dorm",
+   "xp": 40,
+   "say": "방학엔 느티나무 그늘 벤치 경쟁이 없어서 좋아요.",
+   "sayEn": "Over break there's no fight for the shady zelkova benches."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1
+   ],
+   "icon": "⛄",
+   "t": "겨울방학",
+   "en": "Winter break",
+   "hint": "학생회관 식당에서 따뜻한 한 끼 먹기",
+   "hintEn": "Have a warm meal at the Student Center cafeteria",
+   "rx": "학생회관",
+   "xp": 40,
+   "say": "겨울 캠퍼스는 조용해서 건물 번호 외우기 딱 좋아요.",
+   "sayEn": "Winter campus is so quiet, it's the perfect time to memorize building numbers."
+  },
+  {
+   "id": "grad",
+   "months": [
+    2
+   ],
+   "icon": "🎓",
+   "t": "학위수여식",
+   "en": "Commencement",
+   "hint": "대학본부 앞 잔디에서 졸업 사진 구경하기",
+   "hintEn": "Watch the graduation photo shoots on the headquarters lawn",
+   "rx": "대학본부",
+   "xp": 60,
+   "say": "졸업식 날 학사모 던지는 타이밍 맞추는 게 제일 어려워요.",
+   "sayEn": "On graduation day, timing the cap toss is the hardest exam of all."
+  }
  ]
 }
