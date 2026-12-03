@@ -6,5 +6,9 @@
 | --- | --- |
 | 설립 연도, 연혁, 상징, 캠퍼스 구성 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 (2026-12-03 확인) |
 | 건물, 연못, 공원, 운동장, 정문 정류장 이름과 위치 | OpenStreetMap(지도 이름) |
+| 1955 수의학과와 가축병원, 1968 국립 전환, 2001 새바다호, 2001 남명학관, 교훈 개척 | 한국민족문화대백과 「경상국립대학교」 https://encykorea.aks.ac.kr/Article/E0002511 |
+| 1995 통영수산대학 통합, 1984 사범대학 부설 중고등학교 개교 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 |
+| 1988 박물관의 가좌동 고분군 4기 발굴, 6세기 가야 | 한국민족문화대백과 「진주 가좌동 고분군」 https://encykorea.aks.ac.kr/Article/E0054880 |
+| 남명학관 31동, 개척탑, 민주광장, 부설 중고등학교 위치 | 경상국립대 가좌캠퍼스 지도 https://www.gnu.ac.kr/main/cm/campusmap/selectCampusmap.do?campusId=gajwa |
 
 학교 공식 연혁 페이지로 한 번 더 대조하면 좋다. 틀린 것을 찾으면 facts.json과 이 표를 같이 고친다.
