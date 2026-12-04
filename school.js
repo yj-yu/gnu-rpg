@@ -209,7 +209,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [395, 269], "name": ["경상국립대학교 정문", "GNU Main Gate"], "plate": ["경상국립대학교", "GYEONGSANG NATIONAL UNIVERSITY"], "about": ["경상국립대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "GNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [440, 233], "name": ["경상국립대학교 정문", "GNU Main Gate"], "plate": ["경상국립대학교", "GYEONGSANG NATIONAL UNIVERSITY"], "about": ["뾰족한 아치 세 개로 된 정문이에요. 가운데 큰 아치가 찻길을 넘고 양쪽 작은 아치는 보도 위에 있어요. 위로 갈수록 가늘어지는 연한 분홍빛 돌이에요.", "Three pointed arches form the gate. The big middle one spans the road and two smaller ones cover the sidewalks, all in pale pinkish stone that tapers toward the top."], "w": 26, "parts": [{"t": "lancet", "s": [15, 18, 1.6, 1.5], "p": [0, 0, 0], "c": "#d9c2b0"}, {"t": "lancet", "s": [7, 10, 1.1, 1.3], "p": [11.6, 0, 0], "c": "#d9c2b0", "m": 1}, {"t": "box", "s": [2.2, 0.6, 2], "p": [7.4, 0.3, 0], "c": "#c4ac99", "m": 1}, {"t": "box", "s": [1.6, 0.5, 1.8], "p": [15.2, 0.25, 0], "c": "#c4ac99", "m": 1}, {"t": "box", "s": [0.08, 0.04, 1.52], "p": [0, 4, 0], "c": "#b9a291", "rep": [6, 0, 2.2, 0]}, {"t": "plate", "s": [5, 0.85], "p": [0, 12.2, 0.77], "bg": "#d9c2b0", "fg": "#2a2f3a"}]},
  {"id": "mascot", "kind": "animal", "at": [230, 110]}
 ];
 
