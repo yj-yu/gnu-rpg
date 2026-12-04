@@ -233,12 +233,14 @@
    "icon": "🦶",
    "n": "지누 발자국",
    "d": "진주에서 나온 작은 공룡 발자국을 본뜬 도장. 마스코트 지누가 바로 그 공룡이다.",
+   "h": "학식 줄과 동아리 포스터가 모이는 회관",
    "at": {
     "near": "^학생회관$"
    },
    "en": {
     "n": "Jinu footprint",
-    "d": "A stamp shaped like the small dinosaur tracks found in Jinju. Jinu the mascot is that very dinosaur."
+    "d": "A stamp shaped like the small dinosaur tracks found in Jinju. Jinu the mascot is that very dinosaur.",
+    "h": "The hall where lunch lines and club posters meet"
    }
   },
   {
@@ -246,12 +248,14 @@
    "icon": "🥚",
    "n": "아기 공룡 누누",
    "d": "지누가 머리에 얹고 다니는 아기 공룡. 잠깐 내려놓고 갔나 보다.",
+   "h": "축제 날 앞자리 경쟁이 붙는 야외 무대",
    "at": {
     "near": "^야외공연장$"
    },
    "en": {
     "n": "Baby dino Nunu",
-    "d": "The baby dinosaur Jinu carries on its head. Looks like it got set down for a moment."
+    "d": "The baby dinosaur Jinu carries on its head. Looks like it got set down for a moment.",
+    "h": "The outdoor stage where front seats go fast on festival day"
    }
   },
   {
@@ -259,12 +263,14 @@
    "icon": "🍂",
    "n": "느티나무 잎",
    "d": "학교 나무 느티나무의 잎. 5월엔 연두, 11월엔 갈색.",
+   "h": "생일이 둘인 학교 살림 건물 앞 나무",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Zelkova leaf",
-    "d": "A leaf from the school tree. Light green in May, brown in November."
+    "d": "A leaf from the school tree. Light green in May, brown in November.",
+    "h": "A tree outside the admin building of a school with two birthdays"
    }
   },
   {
@@ -272,12 +278,14 @@
    "icon": "🎂",
    "n": "생일 초 두 개",
    "d": "4월 30일과 10월 20일, 생일이 둘인 학교라 초도 두 개.",
+   "h": "4월과 10월에 두 번 축하하는 건물",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Two birthday candles",
-    "d": "April 30 and October 20. A school with two birthdays needs two candles."
+    "d": "April 30 and October 20. A school with two birthdays needs two candles.",
+    "h": "The building that celebrates in both April and October"
    }
   },
   {
@@ -285,12 +293,14 @@
    "icon": "🐈",
    "n": "빛나는 고양이 사진",
    "d": "2007년 자외선에 붉게 빛났던 복제 고양이 기사 스크랩.",
+   "h": "빛나는 고양이를 만든 연구 건물",
    "at": {
     "near": "^수의1호관$"
    },
    "en": {
     "n": "Glowing cat clipping",
-    "d": "A 2007 news clipping about the cloned cats that glowed red under UV."
+    "d": "A 2007 news clipping about the cloned cats that glowed red under UV.",
+    "h": "The lab building that made a glowing cat"
    }
   },
   {
@@ -298,12 +308,14 @@
    "icon": "🏺",
    "n": "가야 토기 조각 모형",
    "d": "가좌동 고분군 발굴을 기념한 토기 조각 모형.",
+   "h": "가야 무덤 네 기를 발굴한 전시관",
    "at": {
     "near": "^경상국립대학교박물관$"
    },
    "en": {
     "n": "Gaya pottery replica",
-    "d": "A replica shard marking the Gajwa-dong tomb excavation."
+    "d": "A replica shard marking the Gajwa-dong tomb excavation.",
+    "h": "The museum that dug up Gaya tombs"
    }
   },
   {
@@ -311,12 +323,14 @@
    "icon": "🔤",
    "n": "GNU 레터링 엽서",
    "d": "중앙도서관 앞 새 조형물 앞에서 찍은 사진 엽서.",
+   "h": "새 글자 조형물이 선 책의 집 앞",
    "at": {
     "near": "^중앙도서관$"
    },
    "en": {
     "n": "GNU lettering postcard",
-    "d": "A photo postcard taken by the new sculpture in front of the Central Library."
+    "d": "A photo postcard taken by the new sculpture in front of the Central Library.",
+    "h": "Outside the house of books with a new letter sculpture"
    }
   },
   {
@@ -324,12 +338,14 @@
    "icon": "☕",
    "n": "가배헌 커피 쿠폰",
    "d": "커피의 옛말을 이름에 단 카페의 도장 쿠폰.",
+   "h": "커피의 옛말을 이름에 단 카페",
    "at": {
     "near": "^가배헌$"
    },
    "en": {
     "n": "Gabaeheon coffee card",
-    "d": "A stamp card from the cafe named after the old word for coffee."
+    "d": "A stamp card from the cafe named after the old word for coffee.",
+    "h": "The cafe named with an old word for coffee"
    }
   },
   {
@@ -337,12 +353,14 @@
    "icon": "🪶",
    "n": "야생동물센터 깃털",
    "d": "치료받고 날아간 새가 남기고 간 깃털 하나.",
+   "h": "다친 새가 쉬어 가는 치료 센터",
    "at": {
     "near": "^경남야생동물센터$"
    },
    "en": {
     "n": "Wildlife center feather",
-    "d": "A feather left by a bird that healed and flew off."
+    "d": "A feather left by a bird that healed and flew off.",
+    "h": "The care center where injured birds rest"
    }
   },
   {
@@ -350,12 +368,14 @@
    "icon": "🏮",
    "n": "남강 유등 미니어처",
    "d": "시월 진주 남강에 뜨는 유등을 손바닥만 하게 만든 것.",
+   "h": "개척탑이 먼저 반기는 학교 어귀",
    "at": {
     "spot": "gate"
    },
    "en": {
     "n": "Namgang lantern miniature",
-    "d": "A palm sized copy of the lanterns that float on Jinju's Namgang River in October."
+    "d": "A palm sized copy of the lanterns that float on Jinju's Namgang River in October.",
+    "h": "The campus entrance where the Pioneer Tower greets you"
    }
   },
   {
@@ -363,12 +383,14 @@
    "icon": "📜",
    "n": "첫 입학생 80명 명부",
    "d": "1948년 진주농과대학 첫 신입생 80명의 빈 명부 칸.",
+   "h": "첫 입학생 80명에서 시작한 단과대학",
    "at": {
     "near": "^농업생명과학대학$"
    },
    "en": {
     "n": "Roll of the first 80",
-    "d": "Blank lines for the 80 students of Jinju Agricultural College's first class in 1948."
+    "d": "Blank lines for the 80 students of Jinju Agricultural College's first class in 1948.",
+    "h": "The college that began with its first eighty students"
    }
   }
  ],
@@ -389,6 +411,10 @@
     "이름은 2019년에야 붙었어. 민주광장. 옆에 1987년 6월을 새긴 표지석도 한번 읽어 봐.",
     "본부부터 박물관까지 이어지는 길 걸어 보면 이 학교가 왜 생일이 둘인지도 알게 될걸."
    ],
+   "after": [
+    "박물관까지 봤어? 우리가 돗자리 펴는 땅 아래 천오백 년 전 무덤이 있었다니, 잔디가 달라 보이지.",
+    "4월 30일 건학기념일 무렵 다시 와. 볕이 딱 돗자리 펴기 좋을 때야."
+   ],
    "en": {
     "n": "Lawn-mat senior",
     "role": "A senior who spreads a mat on the library lawn whenever the sun is out",
@@ -397,6 +423,10 @@
      "It became a lawn in 1983, a fountain in 1996, then a lawn again in 2014. Busy life for one patch of ground.",
      "It only got its name in 2019: Democracy Plaza. Read the stone next to it about June 1987, too.",
      "Walk the route from the main office to the museum and you'll find out why this school has two birthdays."
+    ],
+    "after": [
+     "You saw the museum? Knowing there were 1,500-year-old tombs under our picnic lawn, the grass looks different now.",
+     "Come back around Foundation Day on April 30. The sun is just right for a picnic mat."
     ]
    }
   },
@@ -416,6 +446,10 @@
     "떠난 새가 깃털 하나를 두고 갔는데, 근처에서 보이면 기념으로 가져가세요.",
     "동물의료원 쪽 골목도 걸어 보세요. 1955년 가축병원부터 형광 고양이 이야기까지 다 거기 있어요."
    ],
+   "after": [
+    "농대까지 걸었어요? 동물 골목 끝이 학교의 시작점이라니, 저도 처음엔 신기했어요.",
+    "센터에서 치료받던 새가 날아가는 날이 있어요. 그날 하늘 한 번 보면 일주일 피곤이 풀려요."
+   ],
    "en": {
     "n": "Wildlife center volunteer",
     "role": "A vet student who helps at the center every weekend",
@@ -424,6 +458,10 @@
      "We treat injured wild animals here and send them back to nature. Sometimes an owl, sometimes a water deer.",
      "The bird left a feather behind. If you spot it nearby, keep it as a souvenir.",
      "Try the lane by the Animal Medical Center too. From the 1955 livestock clinic to the glowing cat, it's all there."
+    ],
+    "after": [
+     "You walked to the agriculture college? The end of the animal lane is where the school began. That surprised me too.",
+     "Some days a bird from the center gets released. One look at the sky that day and a week of tiredness lifts."
     ]
    }
   },
@@ -443,6 +481,10 @@
     "탈 안은 덥지만 사람들이 손 흔들어 주면 다 괜찮아져.",
     "아, 머리에 얹고 다니던 아기 공룡 누누를 이 근처에 내려놨는데. 보면 좀 챙겨 줄래?"
    ],
+   "after": [
+    "학생회관까지 왔구나! 지누 가방 고리 몇 개 봤어? 난 오늘 열두 개 셌어.",
+    "시월 개척대동제 때 꼭 와. 무대 앞에서 공룡이 춤추는 건 일 년에 한 번뿐이야."
+   ],
    "en": {
     "n": "Jinu mascot cheerleader",
     "role": "A cheer squad member who guards the stage in a dinosaur suit on festival days",
@@ -451,6 +493,10 @@
      "The autumn Gaecheok Daedongje runs three days across the main field, this outdoor stage and the lawn plaza.",
      "It's hot inside the suit, but when people wave at me it's all fine.",
      "Oh, I set down Nunu, the baby dinosaur I carry on my head, somewhere near here. Could you grab it if you see it?"
+    ],
+    "after": [
+     "You made it to the Student Center! How many Jinu bag charms did you spot? I counted twelve today.",
+     "Don't miss Gaecheok Daedongje in October. A dinosaur dancing in front of the stage happens once a year."
     ]
    }
   },
@@ -496,6 +542,10 @@
     "6세기 무덤이니 천오백 년쯤 됐지. 매일 걷는 땅 아래에 그런 이야기가 있었던 거야.",
     "박물관 앞에 토기 조각 모형이 하나 있을 걸세. 천천히 둘러보고 가게."
    ],
+   "after": [
+    "끝까지 다 걸으셨어요? 저는 이 길을 매일 저녁 도는데도 박물관 이야기는 들을 때마다 새로워요.",
+    "가을엔 느티나무 길이 갈색으로 바뀌어요. 그때 같이 한 바퀴 돌아요."
+   ],
    "en": {
     "n": "Gajwa-dong evening walker",
     "role": "A neighbor who loops the campus every evening",
@@ -504,6 +554,10 @@
      "In 1988 people from this school's museum uncovered four Gaya tombs in the Gajwa-dong burial mounds.",
      "Sixth-century tombs, so about fifteen hundred years old. All that was under the ground I walk on daily.",
      "There should be a model pottery shard by the museum. Take your time looking around."
+    ],
+    "after": [
+     "You walked the whole way? I do this loop every evening and the museum story still feels new.",
+     "In autumn the zelkova road turns brown. Let's do a lap together then."
     ]
    }
   }

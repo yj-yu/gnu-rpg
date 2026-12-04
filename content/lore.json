@@ -238,5 +238,70 @@
    "say": "졸업식 날 학사모 던지는 타이밍 맞추는 게 제일 어려워요.",
    "sayEn": "On graduation day, timing the cap toss is the hardest exam of all."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "생일이 둘인 학교처럼 오늘은 좋은 일이 두 번 온다.",
+    "en": "Like a school with two birthdays, good things come twice today."
+   },
+   {
+    "t": "번호로 부르는 건물을 한 번에 찾는다.",
+    "en": "You find the numbered buildings on the first try."
+   },
+   {
+    "t": "가배헌 커피 도장이 오늘 한 칸 채워진다.",
+    "en": "Your Gabaeheon coffee card gets another stamp today."
+   },
+   {
+    "t": "민주광장 잔디에 돗자리 펼 자리가 딱 하나 남아 있다.",
+    "en": "There's exactly one spot left on the Democracy Plaza lawn for your mat."
+   },
+   {
+    "t": "남강 바람이 시험 걱정을 실어 간다.",
+    "en": "The Namgang breeze carries off your exam worries."
+   },
+   {
+    "t": "지누 발자국을 따라가면 길이 막히지 않는다.",
+    "en": "Follow Jinu's footprints and the path stays clear."
+   }
+  ],
+  "items": [
+   {
+    "i": "🦕",
+    "n": "지누 인형",
+    "en": {
+     "n": "Jinu plush"
+    }
+   },
+   {
+    "i": "🏮",
+    "n": "남강 유등 열쇠고리",
+    "en": {
+     "n": "Namgang lantern keyring"
+    }
+   },
+   {
+    "i": "☕",
+    "n": "가배헌 커피 쿠폰",
+    "en": {
+     "n": "Gabaeheon coffee coupon"
+    }
+   },
+   {
+    "i": "🍃",
+    "n": "느티나무 잎",
+    "en": {
+     "n": "Zelkova leaf"
+    }
+   },
+   {
+    "i": "🍜",
+    "n": "진주냉면 쿠폰",
+    "en": {
+     "n": "Jinju naengmyeon coupon"
+    }
+   }
+  ]
+ }
 }
