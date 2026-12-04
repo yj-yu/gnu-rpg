@@ -1,0 +1,375 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "minju",
+   "icon": "🌱",
+   "n": "민주광장이 걸어온 길",
+   "intro": "1983년에 처음 생긴 잔디밭은 분수대가 되었다가 다시 잔디로 돌아왔고, 2019년에야 공식 이름을 얻었다. 생일이 둘인 학교의 오래된 기억을 따라 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "이 학교는 생일이 둘이다. 1910년 공립진주실업학교에서 온 4월 30일 건학기념일, 그리고 10월 20일 개교기념일. 본부 달력엔 동그라미가 두 번 쳐진다.",
+     "en": {
+      "n": "Administration Building",
+      "t": "This school has two birthdays: April 30, from the 1910 Jinju Public Vocational School, and October 20, its opening day. The calendar in here gets circled twice."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "민주광장",
+     "t": "1983년 9월 잔디밭으로 시작해 80년대엔 학생들이 모이는 광장이었다. 1996년 분수대가 되었다가 2014년 잔디로 돌아왔고, 2019년 공식 이름을 받았고, 이듬해 1987년 6월의 기억을 새긴 표지석이 섰다.",
+     "en": {
+      "n": "Minju Square",
+      "t": "It began as a lawn in September 1983 and became the students' gathering place in the 1980s. It turned into a fountain in 1996, went back to grass in 2014, and officially became Minju (Democracy) Square in 2019. A year later, a marker remembering June 1987 went up."
+     }
+    },
+    {
+     "at": {
+      "near": "^남명학관$"
+     },
+     "n": "남명학관",
+     "t": "2001년 문을 연 31동. 이 캠퍼스에선 건물을 번호로 부르는 게 더 빠르다. 처음엔 암호 같던 숫자가 한 학기면 집 주소처럼 익숙해진다.",
+     "en": {
+      "n": "Nammyeong Hall",
+      "t": "Building 31, opened in 2001. On this campus, numbers are faster than names. They feel like code at first, then become as familiar as a home address within a semester."
+     }
+    },
+    {
+     "at": {
+      "near": "^경상국립대학교박물관$",
+      "spot": "museum"
+     },
+     "n": "박물관",
+     "t": "1988년 이 학교 박물관이 가좌동 고분군에서 6세기 가야 무덤 네 기를 발굴했다. 학교 땅 아래에도 천오백 년 전 이야기가 있었다.",
+     "en": {
+      "n": "GNU Museum",
+      "t": "In 1988 the university museum dug up four sixth century Gaya tombs at the Gajwa-dong burial site. Under school ground lay stories fifteen centuries old."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "민주광장이 1996년부터 2014년까지 잠시 바뀌어 있던 모습은?",
+    "o": [
+     "중앙분수대",
+     "주차장",
+     "야외무대"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was Minju Square between 1996 and 2014?",
+     "o": [
+      "A central fountain",
+      "A parking lot",
+      "An outdoor stage"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Road Minju Square Walked",
+    "intro": "A lawn first laid in 1983 became a fountain, went back to grass, and only got its official name in 2019. Follow the old memories of a school with two birthdays."
+   }
+  },
+  {
+   "id": "vetwalk",
+   "icon": "🐾",
+   "n": "동물 친구들의 골목",
+   "intro": "1955년 수의학과가 생기며 가축병원도 같이 문을 열었다. 그 뒤로 이 캠퍼스 한쪽은 아픈 동물과 다친 야생동물이 찾아오는 곳이 되었다.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^동물의료원$"
+     },
+     "n": "동물의료원",
+     "t": "1955년 수의학과와 함께 문을 연 가축병원이 뿌리다. 대기실에서 보호자와 반려동물이 같이 긴장한 얼굴로 앉아 있다.",
+     "en": {
+      "n": "Animal Medical Center",
+      "t": "Its roots are the livestock hospital that opened with the veterinary department in 1955. In the waiting room, owners and pets sit with the same nervous faces."
+     }
+    },
+    {
+     "at": {
+      "near": "^수의1호관$"
+     },
+     "n": "수의1호관",
+     "t": "2007년 이곳 연구진이 자외선을 비추면 붉게 빛나는 복제 고양이를 만들어 세계 뉴스에 나왔다. 형광 고양이가 나온 학교는 흔치 않다.",
+     "en": {
+      "n": "Veterinary Medicine Bldg 1",
+      "t": "In 2007 researchers here cloned cats that glow red under UV light, and it made world news. Not many schools can say they produced a fluorescent cat."
+     }
+    },
+    {
+     "at": {
+      "near": "^경남야생동물센터$"
+     },
+     "n": "경남야생동물센터",
+     "t": "다친 야생동물을 치료해 자연으로 돌려보내는 곳. 오늘 들어온 손님이 부엉이인지 고라니인지는 문 앞에서는 알 수 없다.",
+     "en": {
+      "n": "Gyeongnam Wildlife Center",
+      "t": "Injured wild animals are treated here and sent back to nature. From the door you can't tell whether today's guest is an owl or a water deer."
+     }
+    },
+    {
+     "at": {
+      "near": "^농업생명과학대학$"
+     },
+     "n": "농업생명과학대학",
+     "t": "1948년 첫 입학생 80명으로 시작한 진주농과대학이 이 학교의 출발점이다. 농대 건물 앞에 서면 학교의 맨 처음과 마주 선 셈이다.",
+     "en": {
+      "n": "College of Agriculture and Life Sciences",
+      "t": "Jinju Agricultural College, which started with 80 students in 1948, is where this school began. Standing here, you're facing the very start."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2007년 이 학교 연구진이 복제해 화제가 된 동물은?",
+    "o": [
+     "자외선에 붉게 빛나는 고양이",
+     "날개 달린 소",
+     "말하는 앵무새"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What animal did researchers here clone in 2007 that made headlines?",
+     "o": [
+      "A cat that glows red under UV",
+      "A winged cow",
+      "A talking parrot"
+     ]
+    }
+   },
+   "en": {
+    "n": "Animal Friends Alley",
+    "intro": "When the veterinary department opened in 1955, a livestock hospital opened with it. Since then this corner of campus has welcomed sick animals and injured wildlife."
+   }
+  },
+  {
+   "id": "jinufest",
+   "icon": "🦖",
+   "n": "지누와 개척대동제",
+   "intro": "교훈은 한 단어, 개척. 마스코트는 진주에서 발자국이 나온 작은 공룡 지누. 가을 축제 사흘 동안 지누를 따라 무대와 잔디를 돌아보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^경상국립대학교 정문$|^정문$",
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "정문을 지나면 개척탑이 먼저 반긴다. 교훈이 '개척' 한 단어라서 탑 이름도 길게 고민할 필요가 없었을 것이다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "Past the main gate, the Gaecheok (Pioneer) Tower greets you. The motto is the single word 'pioneer', so naming the tower can't have taken long."
+     }
+    },
+    {
+     "at": {
+      "near": "^야외공연장$",
+      "spot": "stage"
+     },
+     "n": "야외공연장",
+     "t": "가을 개척대동제는 사흘 동안 대운동장, 야외공연장, 잔디광장을 오가며 열린다. 무대 앞 자리는 해가 지기 전에 찬다.",
+     "en": {
+      "n": "Outdoor Concert Hall",
+      "t": "The autumn Gaecheok Daedongje runs three days across the main field, this stage and the lawn plaza. Seats in front fill before sunset."
+     }
+    },
+    {
+     "at": {
+      "near": "^가배헌$"
+     },
+     "n": "가배헌",
+     "t": "가배는 커피를 부르던 옛말이다. 축제 날 무대 소리를 멀리 들으며 한숨 돌리기 좋은 카페.",
+     "en": {
+      "n": "Gabaeheon",
+      "t": "Gabae is an old Korean word for coffee. A good cafe for catching your breath while the festival stage rumbles in the distance."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "축제 부스 신청서, 동아리 포스터, 학식 줄이 한 건물에 다 모인다. 지누 인형을 단 가방이 유난히 자주 보인다.",
+     "en": {
+      "n": "Student Union Building",
+      "t": "Booth forms, club posters and the cafeteria line all meet in one building. Bags with little Jinu dolls show up a lot."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "마스코트 지누는 어떤 동물일까요?",
+    "o": [
+     "작은 공룡 마이크로랩터",
+     "소",
+     "독수리"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What kind of animal is the mascot Jinu?",
+     "o": [
+      "A little Microraptor dinosaur",
+      "An ox",
+      "An eagle"
+     ]
+    }
+   },
+   "en": {
+    "n": "Jinu and the Gaecheok Festival",
+    "intro": "The motto is one word, pioneer. The mascot is Jinu, a little dinosaur whose tracks turned up in Jinju. Follow Jinu around the stage and lawns during the three day autumn festival."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "jinutrack",
+   "icon": "🦶",
+   "n": "지누 발자국",
+   "d": "진주에서 나온 작은 공룡 발자국을 본뜬 도장. 마스코트 지누가 바로 그 공룡이다.",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Jinu footprint",
+    "d": "A stamp shaped like the small dinosaur tracks found in Jinju. Jinu the mascot is that very dinosaur."
+   }
+  },
+  {
+   "id": "nunu",
+   "icon": "🥚",
+   "n": "아기 공룡 누누",
+   "d": "지누가 머리에 얹고 다니는 아기 공룡. 잠깐 내려놓고 갔나 보다.",
+   "at": {
+    "near": "^야외공연장$"
+   },
+   "en": {
+    "n": "Baby dino Nunu",
+    "d": "The baby dinosaur Jinu carries on its head. Looks like it got set down for a moment."
+   }
+  },
+  {
+   "id": "zelkova",
+   "icon": "🍂",
+   "n": "느티나무 잎",
+   "d": "학교 나무 느티나무의 잎. 5월엔 연두, 11월엔 갈색.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Zelkova leaf",
+    "d": "A leaf from the school tree. Light green in May, brown in November."
+   }
+  },
+  {
+   "id": "twocake",
+   "icon": "🎂",
+   "n": "생일 초 두 개",
+   "d": "4월 30일과 10월 20일, 생일이 둘인 학교라 초도 두 개.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Two birthday candles",
+    "d": "April 30 and October 20. A school with two birthdays needs two candles."
+   }
+  },
+  {
+   "id": "glowcat",
+   "icon": "🐈",
+   "n": "빛나는 고양이 사진",
+   "d": "2007년 자외선에 붉게 빛났던 복제 고양이 기사 스크랩.",
+   "at": {
+    "near": "^수의1호관$"
+   },
+   "en": {
+    "n": "Glowing cat clipping",
+    "d": "A 2007 news clipping about the cloned cats that glowed red under UV."
+   }
+  },
+  {
+   "id": "gayashard",
+   "icon": "🏺",
+   "n": "가야 토기 조각 모형",
+   "d": "가좌동 고분군 발굴을 기념한 토기 조각 모형.",
+   "at": {
+    "near": "^경상국립대학교박물관$"
+   },
+   "en": {
+    "n": "Gaya pottery replica",
+    "d": "A replica shard marking the Gajwa-dong tomb excavation."
+   }
+  },
+  {
+   "id": "lettering",
+   "icon": "🔤",
+   "n": "GNU 레터링 엽서",
+   "d": "중앙도서관 앞 새 조형물 앞에서 찍은 사진 엽서.",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "en": {
+    "n": "GNU lettering postcard",
+    "d": "A photo postcard taken by the new sculpture in front of the Central Library."
+   }
+  },
+  {
+   "id": "gabae",
+   "icon": "☕",
+   "n": "가배헌 커피 쿠폰",
+   "d": "커피의 옛말을 이름에 단 카페의 도장 쿠폰.",
+   "at": {
+    "near": "^가배헌$"
+   },
+   "en": {
+    "n": "Gabaeheon coffee card",
+    "d": "A stamp card from the cafe named after the old word for coffee."
+   }
+  },
+  {
+   "id": "feather",
+   "icon": "🪶",
+   "n": "야생동물센터 깃털",
+   "d": "치료받고 날아간 새가 남기고 간 깃털 하나.",
+   "at": {
+    "near": "^경남야생동물센터$"
+   },
+   "en": {
+    "n": "Wildlife center feather",
+    "d": "A feather left by a bird that healed and flew off."
+   }
+  },
+  {
+   "id": "lantern",
+   "icon": "🏮",
+   "n": "남강 유등 미니어처",
+   "d": "시월 진주 남강에 뜨는 유등을 손바닥만 하게 만든 것.",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "Namgang lantern miniature",
+    "d": "A palm sized copy of the lanterns that float on Jinju's Namgang River in October."
+   }
+  },
+  {
+   "id": "eighty",
+   "icon": "📜",
+   "n": "첫 입학생 80명 명부",
+   "d": "1948년 진주농과대학 첫 신입생 80명의 빈 명부 칸.",
+   "at": {
+    "near": "^농업생명과학대학$"
+   },
+   "en": {
+    "n": "Roll of the first 80",
+    "d": "Blank lines for the 80 students of Jinju Agricultural College's first class in 1948."
+   }
+  }
+ ]
+}

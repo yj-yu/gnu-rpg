@@ -16,3 +16,14 @@
 | 개척대동제 장소와 사흘 일정 | 메트로신문 https://www.metroseoul.co.kr/article/20231010500397 (2026-12-03 확인) |
 
 학교 공식 연혁 페이지로 한 번 더 대조하면 좋다. 틀린 것을 찾으면 facts.json과 이 표를 같이 고친다.
+
+## 이야기 길(tales.json)
+
+`content/tales.json`의 이야기 길 세 개(민주광장이 걸어온 길, 동물 친구들의 골목, 지누와 개척대동제)와 명물 11개는 위 표의 자료에 아래 자료를 더해 썼다. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 민주광장 1983 조성, 1996 분수대, 2014 잔디 복원, 2019 공식 명칭, 2020 유월항쟁 표지석 | 대학저널 https://dhnews.co.kr/news/view/179522107934070 (2026-12-04 확인) |
+| 2024년 12월 중앙도서관 앞 GNU 레터링 조형물 | 더팩트 https://news.tf.co.kr/read/ogmeta/2159824.htm (2026-12-04 확인) |
+| 개척탑, 민주광장, 야외공연장 위치 | 가좌캠퍼스 지도 https://www.gnu.ac.kr/main/cm/campusmap/selectCampusmap.do?campusId=gajwa |
+| 마스코트 지누와 누누 | https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?mi=13278&cntntsId=6225 |
