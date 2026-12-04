@@ -371,5 +371,141 @@
     "d": "Blank lines for the 80 students of Jinju Agricultural College's first class in 1948."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "lawnsenior",
+   "icon": "🌱",
+   "n": "민주광장 돗자리 선배",
+   "role": "볕 좋은 날이면 도서관 앞 잔디에 돗자리를 펴는 4학년",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "trail": "minju",
+   "find": "lettering",
+   "lines": [
+    "여기 잔디 좋지? 근데 이 자리가 한때는 분수대였어.",
+    "1983년에 잔디밭으로 생겼다가 1996년에 분수대, 2014년에 다시 잔디. 자리 하나가 참 바쁘게 살았지.",
+    "이름은 2019년에야 붙었어. 민주광장. 옆에 1987년 6월을 새긴 표지석도 한번 읽어 봐.",
+    "본부부터 박물관까지 이어지는 길 걸어 보면 이 학교가 왜 생일이 둘인지도 알게 될걸."
+   ],
+   "en": {
+    "n": "Lawn-mat senior",
+    "role": "A senior who spreads a mat on the library lawn whenever the sun is out",
+    "lines": [
+     "Nice grass, right? This spot used to be a fountain, though.",
+     "It became a lawn in 1983, a fountain in 1996, then a lawn again in 2014. Busy life for one patch of ground.",
+     "It only got its name in 2019: Democracy Plaza. Read the stone next to it about June 1987, too.",
+     "Walk the route from the main office to the museum and you'll find out why this school has two birthdays."
+    ]
+   }
+  },
+  {
+   "id": "wildvolunteer",
+   "icon": "🦉",
+   "n": "야생동물센터 봉사 학생",
+   "role": "주말마다 센터 일을 돕는 수의학과 학생",
+   "at": {
+    "near": "^경남야생동물센터$"
+   },
+   "trail": "vetwalk",
+   "find": "feather",
+   "lines": [
+    "안녕하세요. 오늘은 새 한 마리가 무사히 날아갔어요.",
+    "여기선 다친 야생동물을 치료해서 자연으로 돌려보내요. 부엉이가 올 때도, 고라니가 올 때도 있어요.",
+    "떠난 새가 깃털 하나를 두고 갔는데, 근처에서 보이면 기념으로 가져가세요.",
+    "동물의료원 쪽 골목도 걸어 보세요. 1955년 가축병원부터 형광 고양이 이야기까지 다 거기 있어요."
+   ],
+   "en": {
+    "n": "Wildlife center volunteer",
+    "role": "A vet student who helps at the center every weekend",
+    "lines": [
+     "Hello. Today one of our birds flew off safe and sound.",
+     "We treat injured wild animals here and send them back to nature. Sometimes an owl, sometimes a water deer.",
+     "The bird left a feather behind. If you spot it nearby, keep it as a souvenir.",
+     "Try the lane by the Animal Medical Center too. From the 1955 livestock clinic to the glowing cat, it's all there."
+    ]
+   }
+  },
+  {
+   "id": "jinusuit",
+   "icon": "🦕",
+   "n": "지누 인형탈 응원단",
+   "role": "축제 날 공룡 탈을 쓰고 무대를 지키는 응원단원",
+   "at": {
+    "near": "^야외공연장$"
+   },
+   "trail": "jinufest",
+   "find": "nunu",
+   "lines": [
+    "크앙! 놀랐어? 나 지누야. 진주에서 발자국이 나온 그 작은 공룡.",
+    "가을 개척대동제는 사흘 동안 대운동장, 여기 야외공연장, 잔디광장을 오가면서 열려.",
+    "탈 안은 덥지만 사람들이 손 흔들어 주면 다 괜찮아져.",
+    "아, 머리에 얹고 다니던 아기 공룡 누누를 이 근처에 내려놨는데. 보면 좀 챙겨 줄래?"
+   ],
+   "en": {
+    "n": "Jinu mascot cheerleader",
+    "role": "A cheer squad member who guards the stage in a dinosaur suit on festival days",
+    "lines": [
+     "Rawr! Surprised? I'm Jinu, the little dinosaur whose footprints were found in Jinju.",
+     "The autumn Gaecheok Daedongje runs three days across the main field, this outdoor stage and the lawn plaza.",
+     "It's hot inside the suit, but when people wave at me it's all fine.",
+     "Oh, I set down Nunu, the baby dinosaur I carry on my head, somewhere near here. Could you grab it if you see it?"
+    ]
+   }
+  },
+  {
+   "id": "hallfresh",
+   "icon": "🍱",
+   "n": "학생회관 점심 새내기",
+   "role": "학식 줄에서 동아리 포스터를 읽는 1학년",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "find": "jinutrack",
+   "lines": [
+    "점심 줄 서는 동안 동아리 포스터를 다 읽게 돼요. 덕분에 가입하고 싶은 데가 세 군데 생겼어요.",
+    "축제 부스 신청서도, 학식도, 동아리방도 이 건물에 다 있어서 하루가 여기서 시작하고 끝나요.",
+    "건물을 번호로 부르는 것도 이제 좀 익숙해졌어요. 처음엔 31동이 무슨 암호인 줄 알았거든요.",
+    "1층 어딘가에 지누 발자국 도장이 있대요. 찍어 가면 기념이 될 거예요."
+   ],
+   "en": {
+    "n": "Student Center freshman",
+    "role": "A first-year who reads club posters while waiting in the cafeteria line",
+    "lines": [
+     "While I wait in the lunch line I end up reading every club poster. Now there are three I want to join.",
+     "Festival booth forms, the cafeteria, club rooms, it's all in this building, so my day starts and ends here.",
+     "I'm getting used to calling buildings by number. At first I thought 'Bldg 31' was some kind of code.",
+     "They say there's a Jinu footprint stamp somewhere around here. It makes a nice keepsake."
+    ]
+   }
+  },
+  {
+   "id": "gajwawalker",
+   "icon": "🏺",
+   "n": "가좌동 산책 주민",
+   "role": "저녁마다 캠퍼스를 한 바퀴 도는 동네 주민",
+   "at": {
+    "near": "^경상국립대학교박물관$"
+   },
+   "trail": "minju",
+   "find": "gayashard",
+   "lines": [
+    "허허, 학생인가? 나는 이 동네 살아서 저녁마다 여기를 걷지.",
+    "1988년에 이 학교 박물관 사람들이 가좌동 고분군에서 가야 무덤 네 기를 찾아냈다네.",
+    "6세기 무덤이니 천오백 년쯤 됐지. 매일 걷는 땅 아래에 그런 이야기가 있었던 거야.",
+    "박물관 앞에 토기 조각 모형이 하나 있을 걸세. 천천히 둘러보고 가게."
+   ],
+   "en": {
+    "n": "Gajwa-dong evening walker",
+    "role": "A neighbor who loops the campus every evening",
+    "lines": [
+     "Ah, a student? I live in the neighborhood, so I walk here every evening.",
+     "In 1988 people from this school's museum uncovered four Gaya tombs in the Gajwa-dong burial mounds.",
+     "Sixth-century tombs, so about fifteen hundred years old. All that was under the ground I walk on daily.",
+     "There should be a model pottery shard by the museum. Take your time looking around."
+    ]
+   }
+  }
  ]
 }
