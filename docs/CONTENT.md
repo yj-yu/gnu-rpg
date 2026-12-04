@@ -27,3 +27,11 @@
 | 2024년 12월 중앙도서관 앞 GNU 레터링 조형물 | 더팩트 https://news.tf.co.kr/read/ogmeta/2159824.htm (2026-12-04 확인) |
 | 개척탑, 민주광장, 야외공연장 위치 | 가좌캠퍼스 지도 https://www.gnu.ac.kr/main/cm/campusmap/selectCampusmap.do?campusId=gajwa |
 | 마스코트 지누와 누누 | https://www.gnu.ac.kr/main/cm/cntnts/cntntsView.do?mi=13278&cntntsId=6225 |
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 1980-10-02 의예과 인가, 1987 부속병원, 창원 분원 2016-06-10 개원과 701병상, 항공우주 특성화와 진주 사천 항공 산업단지, 2018년 기준 단과대학 14 대학원 9 연구소 20, 칠암캠퍼스(의대 간호대)와 내동캠퍼스 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 (2026-12-04 확인) |
+
+lore.json에 더한 near, talk 대사는 지어낸 분위기 문장이다(진주냉면, 진주비빔밥, 진주성과 남강, 이팝나무 같은 지역 이야기만 실제). 지진 관측 시설은 OSM 이름 「Seismological Observatory」를 따랐다.

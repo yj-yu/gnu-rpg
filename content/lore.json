@@ -52,6 +52,22 @@
   {
    "t": "느티나무 그늘이 많아서 여름 공강엔 벤치 자리 경쟁이 있어요.",
    "en": "With all the zelkova shade, there's competition for benches in summer."
+  },
+  {
+   "t": "진주 냉면은 육전을 올려 줘요. 처음 먹으면 고명이 반칙 같아요.",
+   "en": "Jinju naengmyeon comes topped with beef jeon. The first time, the garnish feels like cheating."
+  },
+  {
+   "t": "진주성 성벽 따라 남강 산책하면 시험 걱정이 반쯤 떠내려가요.",
+   "en": "Walk the Namgang along the Jinju Fortress walls and half your exam worries float away."
+  },
+  {
+   "t": "진주 비빔밥은 고명이 꽃처럼 예뻐서 비비기 아깝대요. 결국 다 비벼 먹어요.",
+   "en": "Jinju bibimbap looks like a flower, too pretty to mix, they say. I mix it anyway."
+  },
+  {
+   "t": "봄엔 캠퍼스 이팝나무 꽃이 하얗게 피어요. 멀리서 보면 눈 온 것 같아요.",
+   "en": "In spring the fringe trees on campus bloom white. From afar it looks like snow."
   }
  ],
  "near": [
@@ -94,6 +110,66 @@
    "rx": "스포츠 콤플렉스|체육관",
    "t": "체육관에 오면 공룡처럼 튼튼해질 것 같은 기분이에요.",
    "en": "Coming to the gym makes me feel I'll grow strong as a dinosaur."
+  },
+  {
+   "rx": "공과대학",
+   "t": "공대 400번대 호관은 번호가 이어져 있어서 옆 건물로 넘어가는 게 편해요. 헷갈리는 건 층수예요.",
+   "en": "The engineering halls in the 400s are numbered in a row, so hopping between them is easy. The floors are what confuse me."
+  },
+  {
+   "rx": "인문[12]호관",
+   "t": "인문관 복도에서 한문 소리 내어 읽는 사람을 봤어요. 옛 선비 고장답다 싶었어요.",
+   "en": "I heard someone reading classical Chinese aloud in the humanities hall. Fitting for this old scholarly region."
+  },
+  {
+   "rx": "경영대학",
+   "t": "경영대 열람실은 자격증 시험 기간마다 자리가 금방 차요.",
+   "en": "The business school study room fills up fast every certification exam season."
+  },
+  {
+   "rx": "법과대학",
+   "t": "법대 건물 앞 벤치에선 판례 얘기가 흘러나와요. 귀 기울이면 반은 알아들어요.",
+   "en": "From the bench outside the law building you hear case law chatter. If I listen hard I catch half of it."
+  },
+  {
+   "rx": "약학대학",
+   "t": "약대 건물은 비교적 새 거라 창이 커요. 해 드는 자리가 명당이에요.",
+   "en": "The pharmacy building is fairly new with big windows. The sunny seats are prime real estate."
+  },
+  {
+   "rx": "수의1호관|동물의료원",
+   "t": "동물의료원 앞을 지나면 진료 마친 강아지가 신나서 꼬리를 흔들어요. 다 나았나 봐요.",
+   "en": "Outside the animal medical center, a dog fresh from its checkup wags like crazy. Must be all better."
+  },
+  {
+   "rx": "농생[2-7]호관|농업생명과학",
+   "t": "농생대 실습 온실 앞엔 철마다 다른 작물이 자라요. 지날 때마다 이름 맞히기를 해요.",
+   "en": "Different crops grow by the agriculture greenhouses each season. I play a guessing game every time I pass."
+  },
+  {
+   "rx": "과학[123]호관|자연과학대학",
+   "t": "과학관 옥상 쪽에 관측 장비가 보이는 날이 있어요. 별 보는 동아리 날인가 봐요.",
+   "en": "Some days you see gear on the science building roof. Must be stargazing club night."
+  },
+  {
+   "rx": "예술관",
+   "t": "예술관 복도엔 졸업 전시 포스터가 겹겹이 붙어요. 연말이면 작은 미술관 같아요.",
+   "en": "The arts building hallway fills with grad show posters. By year's end it's like a little gallery."
+  },
+  {
+   "rx": "컴퓨터과학관",
+   "t": "컴퓨터과학관 실습실은 마감 전날 밤 키보드 소리가 빗소리 같아요.",
+   "en": "The night before a deadline, the keyboards in the computer science lab sound like rain."
+  },
+  {
+   "rx": "항공우주산학협력관",
+   "t": "항공우주산학협력관 앞을 지나면 사천 비행기 공장 얘기가 자주 들려요. 진로 고민이 하늘로 향해요.",
+   "en": "Near the aerospace industry building people talk about the Sacheon aircraft plants. Career plans start pointing at the sky."
+  },
+  {
+   "rx": "Seismological Observatory",
+   "t": "여기 지진 관측 시설이 있대요. 땅이 조용한 날이 제일 좋은 날이에요.",
+   "en": "There's a seismic observatory here. The best days are the quiet ones underground."
   }
  ],
  "seasons": [
