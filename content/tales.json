@@ -507,5 +507,55 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {
+   "n": "밴드 공연 동아리 기라성",
+   "d": "악기를 잡고 무대에 서는 밴드 동아리. 축제가 다가오면 합주실 불이 늦게까지 켜져 있다.",
+   "en": {
+    "n": "Giraseong band club",
+    "d": "A band club that picks up instruments and takes the stage. As the festival nears, the practice room lights stay on late."
+   }
+  },
+  {
+   "n": "농구 동아리 오반칙",
+   "d": "운동과 우정이 목표. 이름처럼 다섯 번째 반칙 전까지는 끝까지 뛴다.",
+   "en": {
+    "n": "Obanchik basketball club",
+    "d": "Fitness and friendship come first. True to the name, they play hard right up to the fifth foul."
+   }
+  },
+  {
+   "n": "사진 동아리 흔적",
+   "d": "DSLR, 미러리스, 필름 카메라까지. 출사에서 남긴 흔적을 천막 벽에 붙여 두었다.",
+   "en": {
+    "n": "Heunjeok photography club",
+    "d": "DSLRs, mirrorless and film cameras alike. Prints from past photo walks are pinned to the tent wall."
+   }
+  },
+  {
+   "n": "바둑 동아리 경상바둑회(돌밭)",
+   "d": "대회에 나가고 대회를 연다. 천막 바둑판 앞에서 한 수 가르쳐 준다.",
+   "en": {
+    "n": "Gyeongsang Baduk Club (Dolbat)",
+    "d": "They enter tournaments and host them too. Sit down at the tent board and someone will show you a move."
+   }
+  },
+  {
+   "n": "천문 동아리 고나푸스",
+   "d": "아마추어 천문 동아리. 별을 보고 기록하며 밤하늘을 연구한다.",
+   "en": {
+    "n": "Gonapus astronomy club",
+    "d": "An amateur astronomy club that observes the stars, keeps records and studies the night sky."
+   }
+  },
+  {
+   "n": "전통 차 동아리 죽로다우회",
+   "d": "천막 한쪽에 다기가 놓여 있다. 찻물 끓는 동안 우리 차 이야기를 듣는다.",
+   "en": {
+    "n": "Jukrodauhoe tea club",
+    "d": "A tea set waits at the corner of the tent. While the water boils you hear about Korean tea."
+   }
+  }
  ]
 }
