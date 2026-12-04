@@ -225,5 +225,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["진주식 비빔밥", "Jinju-style bibimbap", "🥗", 1.15, 170], ["진주냉면", "Jinju cold noodles", "🍜", 1.18, 100]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 학교 캠퍼스맵과 위키미디어 공용 가좌캠퍼스 사진 목록, 2023년 중앙도서관 리모델링 기사. 80년대 이전한 캠퍼스라 옅은 콘크리트와 벽돌 강의동이 많고, 컨벤션센터와 산학협력관 같은 새 건물은 유리로 둠(재질 서술 자료는 적음)
-window.SCHOOL.facades = { mix: {"ribbon": 0.5, "brick": 0.3, "stone": 0.1, "glass": 0.1}, names: [["대학본부", "stone"], ["중앙도서관", "glass"], ["컨벤션센터|항공우주산학협력관|ICT융합센터|창업보육센터", "glass"], ["약학대학|법과대학|동물의료원", "stone"], ["박물관", "stone"], ["행복주택|기숙사|생활관|게스트하우스", "dorm"], ["학생회관|아람관|가배헌", "ribbon"]], tint: {"ribbon": "#f2ece2"} };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 학교 캠퍼스맵과 위키미디어 공용 가좌캠퍼스 사진 목록, 2023년 중앙도서관 리모델링 기사. 80년대 이전한 캠퍼스라 옅은 콘크리트와 벽돌 강의동이 많고, 컨벤션센터와 산학협력관 같은 새 건물은 유리로 둠(재질 서술 자료는 적음) 로드뷰(2026-12-04): 공학2호관은 짙은 회갈색 벽돌 5층, 창마다 콘크리트 창턱.
+window.SCHOOL.facades = { mix: {brick:.55, ribbon:.25, stone:.1, glass:.1}, names: [["대학본부", "stone"], ["중앙도서관", "glass"], ["컨벤션센터|항공우주산학협력관|ICT융합센터|창업보육센터", "glass"], ["약학대학|법과대학|동물의료원", "stone"], ["박물관", "stone"], ["행복주택|기숙사|생활관|게스트하우스", "dorm"], ["학생회관|아람관|가배헌", "ribbon"]], tint: {brick:"#ffffff"}, brick: "#6c5c56" };
