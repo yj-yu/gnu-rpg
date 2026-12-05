@@ -225,6 +225,91 @@
     "n": "Jinu and the Gaecheok Festival",
     "intro": "The motto is one word, pioneer. The mascot is Jinu, a little dinosaur whose tracks turned up in Jinju. Follow Jinu around the stage and lawns during the three day autumn festival."
    }
+  },
+  {
+   "id": "jinjusat",
+   "icon": "🛰️",
+   "n": "진주에서 쏘아 올린 작은 위성",
+   "xp": 80,
+   "intro": "주먹 두 개만 한 위성이 진주 이름을 달고 우주로 갔다. 그 위성을 만드는 데 이 학교 학생들이 손을 보탰고, 이제 캠퍼스 안에 위성과 말을 주고받을 지상국까지 들어선다. 연구실에서 하늘까지 따라가 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^항공우주산학협력관$"
+     },
+     "n": "항공우주산학협력관",
+     "t": "학교는 우주항공 쪽을 특성화하려고 우주항공대학을 세웠다. 비행기를 만드는 사천과 가까운 학교라 항공우주공학과 위성 기술 연구가 꾸준하다.",
+     "en": {
+      "n": "Aerospace Industry Cooperation Center",
+      "t": "The school set up a college of aerospace to make it a specialty. Close to Sacheon, where aircraft are built, it keeps up steady research in aerospace engineering and satellites."
+     }
+    },
+    {
+     "at": {
+      "near": "^공동실험실습관$"
+     },
+     "n": "공동실험실습관",
+     "t": "2019년 진주시가 한국산업기술시험원, 이 학교 등과 함께 초소형 위성 진주샛-1을 만들기 시작했다. 석사과정 학생 셋이 개발에 참여했고, 카메라를 붙드는 브래킷은 학교의 3D 프린팅 기술로 직접 뽑았다.",
+     "en": {
+      "n": "Joint Laboratory Building",
+      "t": "In 2019 Jinju city began building the tiny satellite JINJUSat-1 with the Korea Testing Laboratory, this school and others. Three master's students worked on it, and the bracket that holds the camera was 3D printed with the school's own technology."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "진주샛-1은 2023년 11월 12일 미국에서 로켓에 실려 올라갔다. 2025년 3월 15일에는 진주샛-1B가 카메라 셋을 달고 따라 올라가 첫 교신에 성공했다. 가로세로 10cm 정육면체 두 개를 붙인 크기라, 도서관 책 두어 권 부피다.",
+     "en": {
+      "n": "Central Library",
+      "t": "JINJUSat-1 rode a rocket up from the United States on November 12, 2023. On March 15, 2025, JINJUSat-1B followed with three cameras and made first contact. It is two 10 cm cubes stuck together, about the size of a couple of library books."
+     }
+    },
+    {
+     "at": {
+      "near": "^경상 국립 대학교 GNU 스포츠 콤플렉스$"
+     },
+     "n": "스포츠 콤플렉스 앞 하늘",
+     "t": "2027년 12월까지 92억 원을 들여 가좌캠퍼스 안에 위성 지상국을 짓는다. 위성에 명령을 보내고 사진을 받아 분석하는 곳인데, 지역 회사도 빌려 쓸 수 있게 연다. 운동장에서 공을 차다 고개를 들면 그 위로 위성이 지나가는 셈이다.",
+     "en": {
+      "n": "Sky over the Sports Complex",
+      "t": "By December 2027 a 9.2 billion won satellite ground station will be built inside Gajwa campus. It will send commands and receive and analyze images, and local companies can use it too. Look up from the field mid-kick and a satellite may be passing over."
+     }
+    },
+    {
+     "at": {
+      "near": "^경상대학교 창업보육센터$"
+     },
+     "n": "창업보육센터",
+     "t": "다음 위성 진주샛-2는 가로 10cm, 세로 20cm, 높이 30cm쯤 되는 더 큰 위성으로 2027년까지 만든다. 이 학교 우주시스템연구실은 다 쓴 위성을 치우고 지구로 다시 들여오는 기술을 맡았다. 쏘아 올리는 것만큼 잘 내려오는 것도 숙제다.",
+     "en": {
+      "n": "Business Incubator",
+      "t": "The next satellite, JINJUSat-2, is a bigger one about 10 by 20 by 30 cm, due by 2027. The school's space systems lab took on how to retire a spent satellite and bring it back into the atmosphere. Coming down well is as much homework as going up."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "진주샛-1B는 몇 번째로 진주 이름을 달고 올라간 위성일까?",
+    "o": [
+     "두 번째(진주샛-1 다음)",
+     "첫 번째",
+     "다섯 번째"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which Jinju-named satellite was JINJUSat-1B?",
+     "o": [
+      "The second, after JINJUSat-1",
+      "The first",
+      "The fifth"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Tiny Satellite from Jinju",
+    "intro": "A satellite about the size of two fists went to space with Jinju's name on it. Students here helped build it, and now a ground station to talk to satellites is coming to campus. Follow it from the lab to the sky."
+   }
   }
  ],
  "finds": [
@@ -392,6 +477,21 @@
     "d": "Blank lines for the 80 students of Jinju Agricultural College's first class in 1948.",
     "h": "The college that began with its first eighty students"
    }
+  },
+  {
+   "id": "satbracket",
+   "icon": "🖨️",
+   "n": "3D 프린팅 브래킷",
+   "d": "진주샛 카메라를 붙드는 부품을 뽑을 때 시험 삼아 찍어 본 작은 브래킷.",
+   "h": "여러 학과가 함께 쓰는 실험실습관",
+   "at": {
+    "near": "^공동실험실습관$"
+   },
+   "en": {
+    "n": "3D printed bracket",
+    "d": "A small test print of the bracket that holds the JINJUSat camera.",
+    "h": "The lab building shared by many departments"
+   }
   }
  ],
  "folks": [
@@ -558,6 +658,41 @@
     "after": [
      "You walked the whole way? I do this loop every evening and the museum story still feels new.",
      "In autumn the zelkova road turns brown. Let's do a lap together then."
+    ]
+   }
+  },
+  {
+   "id": "satgrad",
+   "icon": "🛰️",
+   "n": "위성 만드는 대학원생",
+   "role": "초소형 위성을 연구하는 우주시스템연구실 석사과정 학생",
+   "at": {
+    "near": "^항공우주산학협력관$"
+   },
+   "trail": "jinjusat",
+   "find": "satbracket",
+   "lines": [
+    "위성이요? 생각보다 작아요. 진주샛-1B는 10cm 정육면체 두 개 붙인 크기예요.",
+    "2019년에 진주시랑 시험원이랑 같이 첫 위성을 만들기 시작했대요. 선배들은 카메라 붙드는 부품을 3D 프린터로 뽑았고요.",
+    "요즘 저는 진주샛-2 때문에 바빠요. 다 쓴 위성을 어떻게 안전하게 지구로 들여올지 연구해요.",
+    "실습관에 시험 삼아 뽑은 브래킷 하나 두고 왔는데, 보이면 좀 챙겨 줄래요?"
+   ],
+   "after": [
+    "창업보육센터까지 걸었어요? 캠퍼스에 지상국이 생기면 여기 회사들도 위성 사진을 바로 받아 볼 수 있어요.",
+    "밤에 운동장에서 하늘 보다가 천천히 움직이는 별이 보이면 위성일지도 몰라요."
+   ],
+   "en": {
+    "n": "Satellite grad student",
+    "role": "A master's student in the space systems lab who builds tiny satellites",
+    "lines": [
+     "Satellites? Smaller than you think. JINJUSat-1B is two 10 cm cubes stuck together.",
+     "In 2019 the city and the testing lab started the first one with us. My seniors 3D printed the part that holds the camera.",
+     "These days I'm busy with JINJUSat-2. I study how to bring a spent satellite safely back into the atmosphere.",
+     "I left a test bracket at the lab building. Could you grab it if you see it?"
+    ],
+    "after": [
+     "You walked to the incubator? Once the ground station opens, companies here can pull satellite images right away.",
+     "If you see a slow-moving star from the field at night, it might be a satellite."
     ]
    }
   }
