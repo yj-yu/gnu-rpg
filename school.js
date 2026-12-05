@@ -20,7 +20,7 @@ window.SCHOOL = {
   395,
   269
  ],
- "yaw": -1.955,
+ "yaw": -1.68,
  "titles": [
   [
    1,
