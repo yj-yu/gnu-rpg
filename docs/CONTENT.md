@@ -35,3 +35,11 @@
 | 1980-10-02 의예과 인가, 1987 부속병원, 창원 분원 2016-06-10 개원과 701병상, 항공우주 특성화와 진주 사천 항공 산업단지, 2018년 기준 단과대학 14 대학원 9 연구소 20, 칠암캠퍼스(의대 간호대)와 내동캠퍼스 | 한국어 위키백과 「경상국립대학교」 https://ko.wikipedia.org/wiki/경상국립대학교 (2026-12-04 확인) |
 
 lore.json에 더한 near, talk 대사는 지어낸 분위기 문장이다(진주냉면, 진주비빔밥, 진주성과 남강, 이팝나무 같은 지역 이야기만 실제). 지진 관측 시설은 OSM 이름 「Seismological Observatory」를 따랐다.
+
+## 2026-12-07 가좌 생활발명팀 및 생활관 보정
+
+- 생활관 10동 지상 15층: https://www.gnu.ac.kr/dorm/na/ntt/selectNttInfo.do?bbsId=2764&mi=8318&nttSn=2008760
+- 생활관 7동 지상 13층: https://www.gnu.ac.kr/dorm/na/ntt/selectNttInfo.do?bbsId=2762&mi=8316&nttSn=2008721
+- 캠퍼스 공식 지도: https://www.gnu.ac.kr/main/cm/campusmap/selectCampusmap.do?mi=12800 ; 저장된 OSM 이름/윤곽과 대조. 높이는 엔진의 층당 3.8m + 1.2m 추정식이며 실측이 아니다. 6동은 중복 표기 가능성이 있어 보류.
+- 2026-06-30 지역문제 해결형 캡스톤디자인 경진대회: https://www.gnu.ac.kr/main/na/ntt/selectNttInfo.do?mi=&nttSn=7556021 ; 외부 보도 https://www.dnews.co.kr/m_home/view.jsp?idxno=202607011746064530603
+- 학교 배경: https://ko.wikipedia.org/wiki/경상국립대학교 ; 나무위키 접근 실패. 역할의 인물, 모형, 대화, 데이터, 발표는 모두 창작이다. 외부 사진/텍스처는 복제하지 않음.

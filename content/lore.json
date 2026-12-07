@@ -170,6 +170,21 @@
    "rx": "Seismological Observatory",
    "t": "여기 지진 관측 시설이 있대요. 땅이 조용한 날이 제일 좋은 날이에요.",
    "en": "There's a seismic observatory here. The best days are the quiet ones underground."
+  },
+  {
+   "rx": "GNU컨벤션센터",
+   "t": "발표 연습 중이에요. 모형보다 설명이 먼저 무너지면 곤란하잖아요.",
+   "en": "I'm rehearsing. It would be awkward if the pitch fell apart before the prototype."
+  },
+  {
+   "rx": "ICT융합센터",
+   "t": "모의 센서 숫자가 이상해서 팀원이랑 다시 확인하는 중이에요.",
+   "en": "The simulated sensor readings look odd, so we're checking them together."
+  },
+  {
+   "rx": "학생회관",
+   "t": "생활발명팀 설문은 한 문장으로 끝나요. 캠퍼스에서 어떤 게 불편한가요?",
+   "en": "Our inventor team has a one-line survey: what could be easier on campus?"
   }
  ],
  "seasons": [
