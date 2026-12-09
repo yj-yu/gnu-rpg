@@ -63,3 +63,7 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 RIG-004 — 승차 회전 누적 수정
+- 경국대 검증판 `271920eb6f108650617d515678a04e6171d782f2`의 avatar/회귀 검사/기존 QA 경로 네 파일만 선택 이식. 기존 학교별 지도, 콘텐츠, 그래픽, 저장키, 차량 물리와 네트워크 유지. 경국대 실제 PC/mobile QA 48241677187 success.
+- 기준 main `642c88a1c35efbd965db8af63c1ad69d1f2ea08d`. Three r160, loader, 남녀 GLB, 기존 avatar/browser/workflow, player/net/starter-entry blob 동일 확인. 경상국립대 실제 GLB 격리 V8 검사에서 이전 첫 repeat UpperLegL drift 0.5366223274177674 실패, 후보 7200 단언 통과. JS 3개 문법 통과. 자체 브라우저 및 Pages 결과는 별도 확인 필요. 공개 화면/실기기 FPS/실서버 멀티 미검증.
